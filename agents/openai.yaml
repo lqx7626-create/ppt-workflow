@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 制作工作流"
+  short_description: "从资料选题、逐页分镜到演讲稿、动画设计与放映验收"
+  default_prompt: "请用 $ppt-workflow 根据我的资料和时间要求制作演示文稿，保留关键决策并验证交付文件。"
